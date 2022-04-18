@@ -1,0 +1,6 @@
+✨ Welkom bij de Connect Your Tribe UI-Stack wiki!
+
+Tijdens het UI stack opdracht heb ik meerdere principes en conventies op het gebied van frontend, interface design en vormgeving toegepast en gecombineerd.
+Op het gebied van frontend heb ik in de UI stack workshop geleerd hoe de JavaScript code er uit ziet voor de loading, empty en error state. Tevens heb ik geleerd op welke plek deze states komen:  De empty state komt alleen in de HTML te staan, deze word beïnvloed tijdens de loading state. De loading state code komt deels voor de ‘fetch’ te staan en na de ‘response’ word de HTML weer leeg gemaakt. De error state komt staat in de ‘fetch’ als else statement, wanneer de fetch niet lukt wordt de error state getoond.
+Op het gebied van interface design heb ik mijn opdracht gebaseerd op de UI-Stack & UI-Principes workshops uit spint 7.  Ik heb veel geleerd over de de verschillende states van de UI-Stack, deze bestaat uit de blank-, loading-, partial-, error- & ideal state. Deze informatie heb ik gecombineerd met principes uit UI-Principes workshop.
+Op het gebied van vormgeving heb ik het principe nabijheid gecombineerd met kleur. Ik het geprobeerd relaties te creëerden tussen gerelateerde elementen.
